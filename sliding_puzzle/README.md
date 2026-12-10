@@ -67,4 +67,16 @@ From the extracted project folder:
 python3 -m unittest discover -s tests -v
 ```
 
+## Team Contributions
+
+- **Jiakai Chen — Puzzle Logic and Search Algorithms.** Implemented the board
+  rules, solvability check, BFS, and A* search. Added shortest-path
+  reconstruction and tracked the number of states expanded by each algorithm.
+
+- **Mingchen Sun — User Interface, Visualization, and Testing.** Built
+  the Tkinter interface, connected it to the solvers, and added the results
+  table and playback controls. Wrote tests for input validation, solution
+  length, and legal moves.
+
+
 
